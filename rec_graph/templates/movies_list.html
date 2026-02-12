@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Фильмы{% endblock %}
+{% block content %}
+<h2>Все фильмы</h2>
+<ul class="list-group">
+    {% for movie in movies %}
+    <li class="list-group-item">
+        <strong>{{ movie.title }}</strong> ({{ movie.year }})<br>
+        Жанры: {% for g in movie.genres.all %}{{ g.name }} {% if not forloop.last %}, {% endif %}{% endfor %}
+    </li>
+    {% endfor %}
+</ul>
+{% endblock %}

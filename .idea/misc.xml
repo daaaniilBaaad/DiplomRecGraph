@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Black">
-    <option name="sdkName" value="Poetry (DiplomRecGraph)" />
+    <option name="sdkName" value="Poetry (PythonProject4)" />
   </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.13 virtualenv at C:\Users\daaaniil\AppData\Local\pypoetry\Cache\virtualenvs\pythonproject4-76dh43eu-py3.13" project-jdk-type="Python SDK" />
 </project>

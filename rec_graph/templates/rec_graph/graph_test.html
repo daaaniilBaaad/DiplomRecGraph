@@ -1,0 +1,15 @@
+<h1>Тест графа</h1>
+
+<h2>Узлы</h2>
+<ul>
+  {% for node, attrs in nodes %}
+    <li>{{ node }} — {{ attrs }}</li>
+  {% endfor %}
+</ul>
+
+<h2>Рёбра</h2>
+<ul>
+  {% for u, v, attrs in edges %}
+    <li>{{ u }} — {{ v }} : {{ attrs }}</li>
+  {% endfor %}
+</ul>

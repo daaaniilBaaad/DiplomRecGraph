@@ -1,0 +1,222 @@
+[
+  {
+    "model": "rec_graph.movie",
+    "pk": 1,
+    "fields": {
+      "title": "Начало",
+      "description": "Фильм о проникновении в сны и изменении реальности.",
+      "year": 2010,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 2,
+    "fields": {
+      "title": "Матрица",
+      "description": "Фантастический боевик о виртуальной реальности.",
+      "year": 1999,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 3,
+    "fields": {
+      "title": "Интерстеллар",
+      "description": "Путешествие через космос в поисках нового дома для человечества.",
+      "year": 2014,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 4,
+    "fields": {
+      "title": "Тёмный рыцарь",
+      "description": "Бэтмен против Джокера в Готэме.",
+      "year": 2008,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 5,
+    "fields": {
+      "title": "Аватар",
+      "description": "Фантастический мир Пандоры и борьба за него.",
+      "year": 2009,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 6,
+    "fields": {
+      "title": "Властелин колец: Братство кольца",
+      "description": "Начало эпической трилогии Средиземья.",
+      "year": 2001,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 7,
+    "fields": {
+      "title": "Гарри Поттер и философский камень",
+      "description": "Начало приключений юного волшебника.",
+      "year": 2001,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 8,
+    "fields": {
+      "title": "Форрест Гамп",
+      "description": "История жизни простого человека в сложном мире.",
+      "year": 1994,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 9,
+    "fields": {
+      "title": "Шрек",
+      "description": "Весёлая история о зелёном огре и его приключениях.",
+      "year": 2001,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 10,
+    "fields": {
+      "title": "Титаник",
+      "description": "Романтическая драма на фоне трагедии огромного корабля.",
+      "year": 1997,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 11,
+    "fields": {
+      "title": "Джокер",
+      "description": "История становления знаменитого злодея.",
+      "year": 2019,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 12,
+    "fields": {
+      "title": "Пираты Карибского моря: Проклятие чёрной жемчужины",
+      "description": "Пиратские приключения Джека Воробья.",
+      "year": 2003,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 13,
+    "fields": {
+      "title": "Начало конца",
+      "description": "Фантастический триллер о катастрофах и выживании.",
+      "year": 2010,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 14,
+    "fields": {
+      "title": "Гладиатор",
+      "description": "История мести римского генерала.",
+      "year": 2000,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 15,
+    "fields": {
+      "title": "Хоббит: Нежданное путешествие",
+      "description": "Приключения Бильбо Бэггинса в Средиземье.",
+      "year": 2012,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 16,
+    "fields": {
+      "title": "Звёздные войны: Новая надежда",
+      "description": "Классика научной фантастики о борьбе света и тьмы.",
+      "year": 1977,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 17,
+    "fields": {
+      "title": "Индиана Джонс: В поисках утраченного ковчега",
+      "description": "Приключения археолога в опасных местах.",
+      "year": 1981,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 18,
+    "fields": {
+      "title": "Бесславные ублюдки",
+      "description": "Фильм Тарантино о мести во времена Второй мировой.",
+      "year": 2009,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 19,
+    "fields": {
+      "title": "Криминальное чтиво",
+      "description": "Культовый фильм Тарантино с несколькими переплетёнными сюжетами.",
+      "year": 1994,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  },
+  {
+    "model": "rec_graph.movie",
+    "pk": 20,
+    "fields": {
+      "title": "Пятый элемент",
+      "description": "Фантастический боевик с приключениями в будущем.",
+      "year": 1997,
+      "type": "movie",
+      "created_at": "2026-02-07T15:00:00Z"
+    }
+  }
+]
