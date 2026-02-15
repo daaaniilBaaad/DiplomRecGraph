@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block title %}Профиль{% endblock %}
+{% block content %}
+<h2>Ваши оценки</h2>
+
+<!-- Таблица текущих взаимодействий -->
+<table class="table">
+    <thead>
+        <tr>
+            <th>Фильм</th>
+            <th>Оценка</th>
+            <th>Просмотрено</th>
+            <th>Нравится</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for inter in interactions %}
+        <tr>
+            <td>{{ inter.movie.title }}</td>
+            <td>{{ inter.rating|default:"—" }}</td>
+            <td>{{ inter.viewed }}</td>
+            <td>{{ inter.liked }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<hr>
+
+<h3>Добавить новое предпочтение</h3>
+<form id="preferenceForm">
+    <div class="mb-2">
+        <label for="movieSelect" class="form-label">Фильм</label>
+        <select id="movieSelect" class="form-select">
+            {% for movie in movies %}
+            <option value="{{ movie.id }}">{{ movie.title }}</option>
+            {% endfor %}
+        </select>
+    </div>
+    <div class="form-check mb-2">
+        <input type="checkbox" class="form-check-input" id="viewedCheckbox">
+        <label class="form-check-label" for="viewedCheckbox">Просмотрено</label>
+    </div>
+    <div class="form-check mb-2">
+        <input type="checkbox" class="form-check-input" id="likedCheckbox">
+        <label class="form-check-label" for="likedCheckbox">Нравится</label>
+    </div>
+    <button type="submit" class="btn btn-primary">Добавить</button>
+</form>
+
+<script>
+document.getElementById("preferenceForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const movie_id = document.getElementById("movieSelect").value;
+    const liked = document.getElementById("likedCheckbox").checked;
+    const viewed = document.getElementById("viewedCheckbox").checked;
+
+    const resp = await fetch("/api/rate/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ movie_id, liked, viewed })
+    });
+
+    if (resp.ok) {
+        alert("Предпочтение добавлено!");
+        window.location.reload();  // обновим страницу, чтобы увидеть изменения
+    } else {
+        alert("Ошибка при добавлении.");
+    }
+});
+</script>
+{% endblock %}
