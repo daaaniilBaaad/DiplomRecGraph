@@ -1,7 +1,7 @@
 import math
 from collections import defaultdict
 
-from rec_graph.models import Interaction
+from rec_graph.models import UserMovieInteraction
 
 
 def cosine_similarity(v1, v2):
@@ -17,7 +17,7 @@ def cosine_similarity(v1, v2):
 
 
 def collaborative_recommendations(user_id, top_n=5):
-    interactions = Interaction.objects.select_related("movie", "user")
+    interactions = UserMovieInteraction.objects.select_related("movie", "user")
 
     # user -> {movie: weight}
     user_ratings = defaultdict(dict)

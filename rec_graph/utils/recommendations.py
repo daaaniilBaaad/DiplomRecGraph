@@ -2,7 +2,7 @@ import networkx as nx
 import numpy as np
 from sklearn.neighbors import NearestNeighbors
 
-from rec_graph.models import Interaction, Movie, User
+from rec_graph.models import UserMovieInteraction, Movie, User
 from rec_graph.utils.collaborative import collaborative_recommendations
 from rec_graph.utils.graph_utils import get_graph
 
@@ -56,7 +56,7 @@ def knn_recommendations(user_id, top_n=5, k=2):
 
     R = np.zeros((len(users), len(movies)))  # матрица рейтингов
 
-    interactions = Interaction.objects.filter(liked=True)
+    interactions = UserMovieInteraction.objects.filter(liked=True)
     for inter in interactions:
         u_idx = user_index[inter.user.id]
         m_idx = movie_index[inter.movie.id]

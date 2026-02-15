@@ -68,16 +68,16 @@ class UserMovieInteraction(models.Model):
         return f"{self.user.username} -> {self.movie.title}"
 
 
-class Interaction(models.Model):
-    user = models.ForeignKey(User, on_delete=models.CASCADE)
-    movie = models.ForeignKey(Movie, on_delete=models.CASCADE)
-    rating = models.IntegerField(null=True, blank=True)
-    liked = models.BooleanField(default=False)
-    viewed = models.BooleanField(default=False)
-    timestamp = models.DateTimeField(auto_now_add=True)
-
-    class Meta:
-        unique_together = ("user", "movie")
-
-    def __str__(self):
-        return f"{self.user.username} - {self.movie.title}"
+# class Interaction(models.Model):
+#     user = models.ForeignKey(User, on_delete=models.CASCADE)
+#     movie = models.ForeignKey(Movie, on_delete=models.CASCADE)
+#     rating = models.IntegerField(null=True, blank=True)
+#     liked = models.BooleanField(default=False)
+#     viewed = models.BooleanField(default=False)
+#     timestamp = models.DateTimeField(auto_now_add=True)
+#
+#     class Meta:
+#         unique_together = ("user", "movie")
+#
+#     def __str__(self):
+#         return f"{self.user.username} - {self.movie.title}"

@@ -1,12 +1,12 @@
 import networkx as nx
 
-from rec_graph.models import Interaction
+from rec_graph.models import UserMovieInteraction
 
 
 def build_graph(interactions=None):
     """Построение графа пользователей и фильмов"""
     if interactions is None:
-        interactions = Interaction.objects.all()
+        interactions = UserMovieInteraction.objects.all()
 
     G = nx.Graph()
 
@@ -32,5 +32,5 @@ def build_graph(interactions=None):
 
 def get_graph():
     """Получаем граф из базы данных."""
-    interactions = Interaction.objects.all()
+    interactions = UserMovieInteraction.objects.all()
     return build_graph(interactions)

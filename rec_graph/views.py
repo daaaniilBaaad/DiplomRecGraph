@@ -1,6 +1,7 @@
 import networkx as nx
 from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
+from django.core.cache import cache
 from django.db.models import Count
 from django.shortcuts import redirect, render
 from rest_framework import status
@@ -186,3 +187,13 @@ def graph_view(request):
     return render(
         request, "rec_graph/graph_test.html", {"nodes": nodes, "edges": edges}
     )
+
+def get_cached_recommendations(user, limit=10):
+    cache_key = f"recommendations_{user.id}_{limit}"
+    recommendations = cache.get(cache_key)
+
+    if recommendations is None:
+        recommendations = recommend_movies_for_user(user, limit=limit)
+        cache.set(cache_key, recommendations, timeout=60 * 1)
+
+    return recommendations
